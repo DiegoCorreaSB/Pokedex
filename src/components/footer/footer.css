@@ -1,0 +1,13 @@
+footer {
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    margin-top: 20px;
+    padding: 10px 0px;
+
+    border-top: 2px dashed white;
+}

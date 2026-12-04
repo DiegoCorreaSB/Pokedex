@@ -1,6 +1,7 @@
 import './App.css'
 import Navigation from './components/header/navigation'
-import ListPokedex from './components/listPokedex/listPokedex'
+import ListPokedex from './components/cardPokemon/cardPokemon'
+import Footer from './components/footer/footer'
 
 function App() {
   // async function buscarPokemon() {
@@ -19,6 +20,8 @@ function App() {
     <>
       <Navigation />
       <ListPokedex />
+
+      <Footer />
       
     </>
   )
